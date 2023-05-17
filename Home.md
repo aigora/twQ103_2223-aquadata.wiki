@@ -1,3 +1,22 @@
+Con el fichero dado de fuentes de Lavapies, hemos abierto el fichero en modo lectura, y lo hemos guardado en el int main como vector de estructuras, siendo el tamaño una variable declarada como TAM_FUENTE.
+```
+char nconductividad[20], nturbidez[20], ncoliformes[20], npH[20], nparametro[20];
+	fentrada = fopen("202301_Lavapies.txt", "r");
+	if (fentrada == NULL) {
+		printf("Error, no puede abrir el fichero.\n");
+		return 0;
+	}
+	fscanf(fentrada, "%s %s %s %s %s",  nparametro, npH, nconductividad, nturbidez, ncoliformes);
+	i=0;
+	TAM_FUENTE=0;
+	 while(fscanf(fentrada, "%s %f %d %d %d", barrio[i].fuente, &barrio[i].pH, &barrio[i].conductividad, &barrio[i].turbidez, &barrio[i].coliformes)!= EOF){
+		i++;
+		TAM_FUENTE++;
+	}
+	
+	fclose(fentrada);
+```
+
 Nada más abrir el programa, nos encontramos con una ventana de inicio de sesión. En el que si ya eres un usuario registrado, inicias sesión como profesor, si eres un usuario que no está incluido en el fichero, entras como alumno. Mediante un fichero creado por nosotros, hemos asociado un nombre de usuario y una contraseña si se quiere entrar al programa iniciando sesión.
 
 ```
@@ -28,5 +47,5 @@ Si abres el programa como alumno, solo se dispondrá la opción de obtener infor
 	printf("4: Salir del programa\n");
 	scanf("%d", &opcion);
 ```
- 
+ Dentro de la funncion
 
