@@ -33,19 +33,22 @@ rosabarajas	efectomesomero
 ```
     
 
-Te pedirá tu usuario, si has introducido uno ya existente, el programa te dirá que eres un profesor y , a continuación , te pedirá la contraseña asociada a tu usuario hasta que se ponga correctamente. En este apartado del programa, como profesor se dispondrá de un menú principal en el que se puede realizar la opción que desee el usuario.
+Te pedirá tu usuario, si has introducido uno ya existente, el programa te dirá que eres un profesor y , a continuación , te pedirá la contraseña asociada a tu usuario hasta que ambas se introduzcan correctamente. En este apartado del programa, como profesor se dispondrá de un menú principal en el que se puede realizar la opción que desee el usuario.
 Si abres el programa como alumno, solo se dispondrá la opción de obtener información adicional sobre las fuentes.
 
 ```
 
 	do{
 
-	printf("Introduce la opcion que desee\n");
+	printf("Introduce la opción que desee\n");
 	printf("1: Buscar Datos de la fuente\n");
 	printf("2: Anadir otra fuente\n");
-	printf("3: Informacion\n");
+	printf("3: Información\n");
 	printf("4: Salir del programa\n");
-	scanf("%d", &opcion);
+	scanf("%d", &opción);
 ```
- Dentro de la funncion
+ Dentro de la primera opción
+Se podrán buscar datos de fuentes determinadas o estadísticas de las mismas, 
+Para buscar los datos, pedimos que parámetro se quiere buscar entre un intervalo, para ello, hemos creado una función para cada parámetro compara el parámetro introducido con el del vector de estructuras recorriéndolo con un bucle por cada intervalo
+
 
