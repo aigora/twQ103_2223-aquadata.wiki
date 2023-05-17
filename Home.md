@@ -11,7 +11,7 @@ pilarsaavedra	fenolesyalcoholes
 marreciovista   caballera
 irenemartin	itsthefinal
 rosabarajas	efectomesomero
-´´´
+
 
 Te pedirá tu usuario, si has introducido uno ya existente, el programa te dirá que eres un profesor y , a continuación , te pedirá la contraseña asociada a tu usuario hasta que se ponga correctamente. En este apartado del programa, como profesor se dispondrá de un menú principal en el que se puede realizar la opción que desee el usuario.
 Si abres el programa como alumno, solo se dispondrá la opción de obtener información adicional sobre las fuentes.
