@@ -49,7 +49,7 @@ Si abres el programa como alumno, solo se dispondrá la opción de obtener infor
 ```
  Dentro de la primera opción
 Se podrán buscar datos de fuentes determinadas o estadísticas de las mismas, 
-Para buscar los datos, pedimos que parámetro se quiere buscar entre un intervalo, para ello, hemos creado una función para cada parámetro compara el parámetro introducido con el del vector de estructuras recorriéndolo con un bucle por cada intervalo. Por ejemplo, el del pH:
+Para buscar los datos, pedimos qué parámetro se quiere buscar entre un intervalo determinado, para ello, hemos creado una función para cada parámetro en el que se compara el parámetro introducido con el del vector de estructuras recorriéndolo con un bucle por cada intervalo. Por ejemplo, el del pH:
 ```
 
 void buscarph(struct Tfuente barrio[], float ph, int TAM_FUENTE){
@@ -79,5 +79,68 @@ void buscarph(struct Tfuente barrio[], float ph, int TAM_FUENTE){
                                 printf("%s %f %d %d %d\n", barrio[i].fuente, barrio[i].pH, barrio[i].conductividad, barrio[i].turbidez, barrio[i].coliformes);}}}
 
 ```
+Si se elige la opcion de éstaditica, se podrán conocer las medias de cada parámetro de las fuentes totales. Para ello realizado una función `media´ por cada parámetro que se pide. Por ejemplo el de conductividad:
+```
+float mediac (struct Tfuente barrio[], int dim) {
+	int i=0;
+	float media=0;
+
+for(i=1;i<=dim;i++){
+		media += barrio[i].conductividad;}
 
 
+	return (media);
+}
+```
+También, se podrán conocer, la mejor fuente de todas y la peor, con un ranking a base de puntos, hemos caracterizado "la mejor fuente", como una que tenga un pH entre 6.8 y 7.2, una conductividad mayor que 190, una turbidez y coliformes nula. La que tenga más puntos se imprime como la "mejor fuente" y la que tenga menos puntos se imprime como la "peor fuente"
+```
+	for(i=1;i<TAM_FUENTE;i++){
+                    if(barrio[i].pH >= 6.8 && barrio[i].pH <= 7.2){
+                       barrio[i].puntos1=3;
+                    } else if(barrio[i].pH > 7.2 && barrio[i].pH <= 8){
+                        barrio[i].puntos1 = 2;
+                    }else if(barrio[i].pH >=6 && barrio[i].pH < 6.8){
+                        barrio[i].puntos1 = 1;
+                    }else {
+                        barrio[i].puntos1= 0;}
+                    if(barrio[i].conductividad >= 190){
+                        barrio[i].puntos2= 3;
+                    } else if (barrio[i].conductividad >= 145){
+                         barrio[i].puntos2= 2;
+                    } else if (barrio[i].conductividad >= 100){
+                         barrio[i].puntos2= 1;
+                    }else {
+                         barrio[i].puntos2= 0;
+                    }
+                    if(barrio[i].turbidez == 0){
+                        barrio[i].puntos3= 3;
+                    }else if (barrio[i].turbidez >= 1 && barrio[i].turbidez <= 4){
+                        barrio[i].puntos3= 1;
+                    }else {
+                        barrio[i].puntos3= 0;}
+                    if(barrio[i].coliformes == 0){
+                         barrio[i].puntos3= 3;
+                    }else {
+                         barrio[i].puntos3= 0;}
+                         barrio[i].ptotal = barrio[i].puntos1 + barrio[i].puntos2 + barrio[i].puntos3;
+                        }
+
+                    mejorfuente = barrio[0];
+                       for(i=1; i< TAM_FUENTE; i++){
+                        if (mejorfuente.ptotal  < barrio[i].ptotal){
+                            mejorfuente=barrio[i];
+                            }
+                        }
+
+                    printf("La mejor fuente es la %s.\n", mejorfuente.fuente);
+
+                    peorfuente = barrio[0];
+                       for(i=1; i< TAM_FUENTE; i++){
+                        if (peorfuente.ptotal  > barrio[i].ptotal){
+                            peorfuente=barrio[i];
+                            }
+                        }
+
+                    printf("La peor fuente es la %s.\n", peorfuente.fuente);
+
+```
