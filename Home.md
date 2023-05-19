@@ -70,7 +70,7 @@ void buscarph(struct Tfuente barrio[], float ph, int TAM_FUENTE){
                                 printf("%s %f %d %d %d\n", barrio[i].fuente, barrio[i].pH, barrio[i].conductividad, barrio[i].turbidez, barrio[i].coliformes);}}}
 
 ```
-Si se elige la opcion de éstaditica, se podrán conocer las medias de cada parámetro de las fuentes totales. Para ello realizado una función `media´ por cada parámetro que se pide. Por ejemplo el de conductividad:
+Si se elige la opción de estadística, se podrán conocer las medias de cada parámetro de las fuentes totales. Para ello realizado una función `media´ por cada parámetro que se pide. Por ejemplo el de conductividad:
 ```
 float mediac (struct Tfuente barrio[], int dim) {
 	int i=0;
