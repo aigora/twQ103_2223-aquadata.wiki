@@ -49,6 +49,35 @@ Si abres el programa como alumno, solo se dispondrá la opción de obtener infor
 ```
  Dentro de la primera opción
 Se podrán buscar datos de fuentes determinadas o estadísticas de las mismas, 
-Para buscar los datos, pedimos que parámetro se quiere buscar entre un intervalo, para ello, hemos creado una función para cada parámetro compara el parámetro introducido con el del vector de estructuras recorriéndolo con un bucle por cada intervalo
+Para buscar los datos, pedimos que parámetro se quiere buscar entre un intervalo, para ello, hemos creado una función para cada parámetro compara el parámetro introducido con el del vector de estructuras recorriéndolo con un bucle por cada intervalo. Por ejemplo, el del pH:
+```
+
+void buscarph(struct Tfuente barrio[], float ph, int TAM_FUENTE){
+                        int i=0;
+
+                        if(ph>=6 && ph<=6.5){
+                            printf("Las fuentes con un ph mas cercanas a %f que se encuentran entre 6 y 6.5 son:\n", ph);
+                            for(i=0;i<TAM_FUENTE;i++){
+                              if (barrio[i].pH >=6 && barrio[i].pH<=6.5)
+                                printf("%s %f %d %d %d\n", barrio[i].fuente, barrio[i].pH, barrio[i].conductividad, barrio[i].turbidez, barrio[i].coliformes);}}
+                        else if(ph<=7){
+                            printf("Las fuentes con un ph mas cercanas a %f que se encuentran entre 6.5 y 7 son:\n", ph);
+                          	for(i=0;i<=TAM_FUENTE;i++){
+                                    if (barrio[i].pH >=6.5 && barrio[i].pH<=7)
+                                        printf("%s %f %d %d %d\n", barrio[i].fuente, barrio[i].pH, barrio[i].conductividad, barrio[i].turbidez, barrio[i].coliformes);}}
+
+                        else if(ph<=7.5){
+                            printf("Las fuentes con un ph mas cercanas a %f que se encuentran entre 7 y 7.5 son:\n", ph);
+                        	for(i=0;i<TAM_FUENTE;i++){
+							  if (barrio[i].pH >=7 && barrio[i].pH<=7.5)
+                                printf("%s %f %d %d %d\n", barrio[i].fuente, barrio[i].pH, barrio[i].conductividad, barrio[i].turbidez, barrio[i].coliformes);}}
+
+                         else if(ph<=8){
+                            printf("Las fuentes con un ph mas cercanas a %f que se encuentran entre 7.5 y 8 son:\n", ph);
+                        for(i=0;i<TAM_FUENTE;i++){
+							  if (barrio[i].pH >=7.5 && barrio[i].pH<=8)
+                                printf("%s %f %d %d %d\n", barrio[i].fuente, barrio[i].pH, barrio[i].conductividad, barrio[i].turbidez, barrio[i].coliformes);}}}
+
+```
 
 
