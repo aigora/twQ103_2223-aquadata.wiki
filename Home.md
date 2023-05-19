@@ -37,17 +37,6 @@ Te pedirá tu usuario, si has introducido uno ya existente, el programa te dirá
 Si abres el programa como alumno, solo se dispondrá la opción de obtener información adicional sobre las fuentes.
 <img width="272" alt="inicio" src="https://github.com/aigora/twQ103_2223-aquadata/assets/101015469/0c0bd2d5-e059-4177-8ba9-a368574daaef">
 
-```
-
-	do{
-
-	printf("Introduce la opción que desee\n");
-	printf("1: Buscar Datos de la fuente\n");
-	printf("2: Anadir otra fuente\n");
-	printf("3: Información\n");
-	printf("4: Salir del programa\n");
-	scanf("%d", &opción);
-```
  Dentro de la primera opción
 Se podrán buscar datos de fuentes determinadas o estadísticas de las mismas, 
 Para buscar los datos, pedimos qué parámetro se quiere buscar entre un intervalo determinado, para ello, hemos creado una función para cada parámetro en el que se compara el parámetro introducido con el del vector de estructuras recorriéndolo con un bucle por cada intervalo. Por ejemplo, el del pH:
