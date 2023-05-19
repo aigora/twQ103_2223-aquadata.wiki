@@ -31,10 +31,11 @@ marreciovista   caballera
 irenemartin	itsthefinal
 rosabarajas	efectomesomero
 ```
-    
+   
 
 Te pedirá tu usuario, si has introducido uno ya existente, el programa te dirá que eres un profesor y , a continuación , te pedirá la contraseña asociada a tu usuario hasta que ambas se introduzcan correctamente. En este apartado del programa, como profesor se dispondrá de un menú principal en el que se puede realizar la opción que desee el usuario.
 Si abres el programa como alumno, solo se dispondrá la opción de obtener información adicional sobre las fuentes.
+<img width="272" alt="inicio" src="https://github.com/aigora/twQ103_2223-aquadata/assets/101015469/0c0bd2d5-e059-4177-8ba9-a368574daaef">
 
 ```
 
