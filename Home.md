@@ -133,12 +133,11 @@ También, se podrán conocer, la mejor fuente de todas y la peor, con un ranking
                         }
 
                     printf("La peor fuente es la %s.\n", peorfuente.fuente);
-````````
+```
 
 
 Por último, se imprimirán por pantalla las distintas de media de cada parámetro.`
-
-````````````
+```
 
 
             	printf("Media conductividad: %f\n", mediac (barrio, TAM_FUENTE)/TAM_FUENTE);
@@ -150,7 +149,7 @@ Por último, se imprimirán por pantalla las distintas de media de cada parámet
 		   }while ( opciondato != 'B' && opciondato != 'E');
 		break;
 
-``````
+```
 
 En próximo lugar, si se ha entrado como opción profesor, la opción permitirá al usuario ingresar una o varias fuentes al programa con sus datos correspondientes. Para ello, se ha contado con el número previo de fuentes más la añadida o añadidas y mediante un bucle for se pedirán los datos nuevos. 
 Más tarde, se abrirá el fichero que contiene los datos de las fuentes previas, en modo escritura.
@@ -158,7 +157,7 @@ En último lugar, gracias a la función fprintf, los datos nuevos quedarán escr
 
 
 
-````````````
+```
 	case 2:
 
 			printf("Introduce el n%cmero de fuentes que quieres a%cadir\n", 163, 164);
@@ -194,13 +193,13 @@ En último lugar, gracias a la función fprintf, los datos nuevos quedarán escr
 
 
 			break;
-```````
+```
 La tercera opción que el usuario podrá escoger es el apartado de información. Se ha creado una nueva variable llamada nepecies la cual, dependiendo del tipo de coliformes que contenga una determinada fuente, se imprimirán por pantalla, diferentes datos. 
 Para ellos, mediante un bucle for, se ha recorrido el parámetro "Coliformes" de cada fuente del fichero. El usuario podrá conocer las causas y advertencias sobre las fuentes que tengan un o dos tipos de coliformes patógenos, además de los benefecios de las fuentes que no los tengan. Tras introducir el número de coliformes deseados entre 0 y 2, se imprimirán aquellas fuentes que porten el número de coliformes introducido.
 
 
 
-````````
+```
   printf("%cHola usuario%c", 173,33);
 				printf("En este apartado podr%cs conocer informaci%cn sobre el peligro de la presencia de los coliformes y sus 
                                 consecuencias\n", 160,162);
