@@ -82,7 +82,6 @@ for(i=1;i<=dim;i++){
 }
 ```
 Debido a que el programa que no permite crear una función general que calcule las distintas medias de cada parámetro, se tuvieron que crear cada una de manera individual. 
-Además, si el usuario podrá seleccionar un parámetro entre: coliformes, pH, turbidez y conductividad. Una vez seleccionado, ingresar un número determinado y mediante distintos rangos creados, se imprimirán las fuentes que estén acorde al número introducido.
 
 ```
 float mediac (struct Tfuente barrio[], int dim) {
