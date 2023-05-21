@@ -1,4 +1,4 @@
-Con el fichero dado de fuentes de Lavapies, hemos abierto el fichero en modo lectura, y lo hemos guardado en el int main como vector de estructuras, siendo el tamaño una variable declarada como TAM_FUENTE.
+Con el fichero dado de fuentes de Lavapiés, hemos abierto el fichero en modo lectura, y lo hemos guardado en el int main como vector de estructuras, siendo el tamaño una variable declarada como TAM_FUENTE.
 ```
 	char nconductividad[20], nturbidez[20], ncoliformes[20], npH[20], nparametro[20];
 	fentrada = fopen("202301_Lavapies.txt", "r");
@@ -17,7 +17,7 @@ Con el fichero dado de fuentes de Lavapies, hemos abierto el fichero en modo lec
 	fclose(fentrada);
 ```
 
-Nada más abrir el programa, nos encontramos con una ventana de inicio de sesión. En el que si ya eres un usuario registrado, inicias sesión como profesor, si eres un usuario que no está incluido en el fichero, entras como alumno. Mediante un fichero creado por nosotros, hemos asociado un nombre de usuario y una contraseña si se quiere entrar al programa iniciando sesión.
+Nada más abrir el programa, nos encontramos con una ventana de inicio de sesión. En el que, si ya eres un usuario registrado, inicias sesión como profesor. Si eres un usuario que no está incluido en el fichero, entras como alumno. Mediante un fichero creado por nosotros, hemos asociado un nombre de usuario y una contraseña si se quiere entrar al programa iniciando sesión.
 
 ```
 raquelcedazo	1nf0rmat1c4
@@ -33,14 +33,12 @@ rosabarajas	efectomesomero
 ```
    
 
-Te pedirá tu usuario, si has introducido uno ya existente, el programa te dirá que eres un profesor y , a continuación , te pedirá la contraseña asociada a tu usuario hasta que ambas se introduzcan correctamente. En este apartado del programa, como profesor se dispondrá de un menú principal en el que se puede realizar la opción que desee el usuario.
+Te pedirá tu usuario, si has introducido uno ya existente, el programa te dirá que eres un profesor y, a continuación, te pedirá la contraseña asociada a tu usuario hasta que ambas se introduzcan correctamente. En este apartado del programa, como profesor, se dispondrá de un menú principal en el que se puede realizar la opción que desee el usuario.
 
 Si abres el programa como alumno, solo se dispondrá la opción de obtener información adicional sobre las fuentes.
 <img width="272" alt="inicio" src="https://github.com/aigora/twQ103_2223-aquadata/assets/101015469/0c0bd2d5-e059-4177-8ba9-a368574daaef">
 
- Dentro de la primera opción.
-Se podrán buscar datos de fuentes determinadas o estadísticas de las mismas, 
-Para buscar los datos, pedimos qué parámetro se quiere buscar entre un intervalo determinado, para ello, hemos creado una función para cada parámetro en el que se compara el parámetro introducido con el del vector de estructuras recorriéndolo con un bucle por cada intervalo. Por ejemplo, el del pH:
+ Dentro de la primera opción se podrán buscar datos de fuentes determinadas o estadísticas de las mismas. Para buscar los datos, pedimos qué parámetro se quiere buscar entre un intervalo determinado. Para ello, hemos creado una función para cada parámetro en el que se compara el parámetro introducido con el del vector de estructuras recorriéndolo con un bucle por cada intervalo. Por ejemplo, el del pH:
 ```
 
 void buscarph(struct Tfuente barrio[], float ph, int TAM_FUENTE){
@@ -136,7 +134,7 @@ También, se podrán conocer, la mejor fuente de todas y la peor, con un ranking
 ```
 
 
-Por último, se imprimirán por pantalla las distintas de media de cada parámetro.`
+Por último, se imprimirán por pantalla las distintas medias de cada parámetro.`
 ```
 
 
@@ -194,7 +192,7 @@ En último lugar, gracias a la función fprintf, los datos nuevos quedarán escr
 
 			break;
 ```
-La tercera opción que el usuario podrá escoger es el apartado de información. Se ha creado una nueva variable llamada nepecies la cual, dependiendo del tipo de coliformes que contenga una determinada fuente, se imprimirán por pantalla, diferentes datos. 
+La tercera opción que el usuario podrá escoger es el apartado de información. Se ha creado una nueva variable llamada nespecies. La cual, dependiendo del tipo de coliformes que contenga una determinada fuente, se imprimirán por pantalla diferentes datos. 
 Para ellos, mediante un bucle for, se ha recorrido el parámetro "Coliformes" de cada fuente del fichero. El usuario podrá conocer las causas y advertencias sobre las fuentes que tengan un o dos tipos de coliformes patógenos, además de los benefecios de las fuentes que no los tengan. Tras introducir el número de coliformes deseados entre 0 y 2, se imprimirán aquellas fuentes que porten el número de coliformes introducido. En el caso de que el usuario introduzca un valor superior a 2 u otro elemento, se le notificará que no hay esa cantidad de coliformes.
 
 
@@ -286,8 +284,8 @@ Para ellos, mediante un bucle for, se ha recorrido el parámetro "Coliformes" de
 			break;
 
 ```
-La última parte tiene que ver con las funciones creadas para calcular las diferentes medias. Debido a que el programa que no permite crear una función general que calcule las distintas medias de cada parámetro. Se tuvieron que crear cada una de manera individual. 
-Además, si el usuario podrá seleccionar un parámetro entre: coliformes, pH, turbidez y conductividad; Y una vez seleccionado, ingresar un número determinado y mediante distintos rangos creados, se imprimiran las fuentes que estén acorde al número introcido.
+La última parte tiene que ver con las funciones creadas para calcular las diferentes medias. Debido a que el programa que no permite crear una función general que calcule las distintas medias de cada parámetro, se tuvieron que crear cada una de manera individual. 
+Además, si el usuario podrá seleccionar un parámetro entre: coliformes, pH, turbidez y conductividad. Una vez seleccionado, ingresar un número determinado y mediante distintos rangos creados, se imprimirán las fuentes que estén acorde al número introducido.
 ```
 
 
