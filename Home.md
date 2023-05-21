@@ -195,7 +195,7 @@ En último lugar, gracias a la función fprintf, los datos nuevos quedarán escr
 			break;
 ```
 La tercera opción que el usuario podrá escoger es el apartado de información. Se ha creado una nueva variable llamada nepecies la cual, dependiendo del tipo de coliformes que contenga una determinada fuente, se imprimirán por pantalla, diferentes datos. 
-Para ellos, mediante un bucle for, se ha recorrido el parámetro "Coliformes" de cada fuente del fichero. El usuario podrá conocer las causas y advertencias sobre las fuentes que tengan un o dos tipos de coliformes patógenos, además de los benefecios de las fuentes que no los tengan. Tras introducir el número de coliformes deseados entre 0 y 2, se imprimirán aquellas fuentes que porten el número de coliformes introducido.
+Para ellos, mediante un bucle for, se ha recorrido el parámetro "Coliformes" de cada fuente del fichero. El usuario podrá conocer las causas y advertencias sobre las fuentes que tengan un o dos tipos de coliformes patógenos, además de los benefecios de las fuentes que no los tengan. Tras introducir el número de coliformes deseados entre 0 y 2, se imprimirán aquellas fuentes que porten el número de coliformes introducido. En el caso de que el usuario introduzca un valor superior a 2 u otro elemento, se le notificará que no hay esa cantidad de coliformes.
 
 
 
@@ -285,4 +285,190 @@ Para ellos, mediante un bucle for, se ha recorrido el parámetro "Coliformes" de
 			 	printf("No hay esa cantidad de colonias coliformes \n");}
 			break;
 
+```
+La última parte tiene que ver con las funciones creadas para calcular las diferentes medias. Debido a que el programa que no permite crear una función general que calcule las distintas medias de cada parámetro. Se tuvieron que crear cada una de manera individual. 
+Además, si el usuario podrá seleccionar un parámetro entre: coliformes, pH, turbidez y conductividad; Y una vez seleccionado, ingresar un número determinado y mediante distintos rangos creados, se imprimiran las fuentes que estén acorde al número introcido.
+```
 
+
+
+
+}}while(opcionprofesor > 4 || opcionprofesor < 1);//corchete del primer switch case y del primer do
+	if(opcionprofesor == 4){
+		return 0;}
+}}//corchetes del int main y del else
+
+void buscarph(struct Tfuente barrio[], float ph, int TAM_FUENTE){
+                        int i=0;
+
+                        if(ph>=6 && ph<=6.5){
+                            printf("Las fuentes con un ph m%cs cercanas a %f que se encuentran entre 6 y 6.5 son:\n", 160, ph);
+                            for(i=0;i<TAM_FUENTE;i++){
+                              if (barrio[i].pH >=6 && barrio[i].pH<=6.5)
+                                printf("%s %f %d %d %d\n", barrio[i].fuente, barrio[i].pH, barrio[i].conductividad, barrio[i].turbidez, barrio[i].coliformes);}}
+                        else if(ph<=7){
+                            printf("Las fuentes con un ph m%cs cercanas a %f que se encuentran entre 6.5 y 7 son:\n", 160, ph);
+                          	for(i=0;i<=TAM_FUENTE;i++){
+                                    if (barrio[i].pH >=6.5 && barrio[i].pH<=7)
+                                        printf("%s %f %d %d %d\n", barrio[i].fuente, barrio[i].pH, barrio[i].conductividad, barrio[i].turbidez, barrio[i].coliformes);}}
+
+                        else if(ph<=7.5){
+                            printf("Las fuentes con un ph m%cs cercanas a %f que se encuentran entre 7 y 7.5 son:\n", 160, ph);
+                        	for(i=0;i<TAM_FUENTE;i++){
+							  if (barrio[i].pH >=7 && barrio[i].pH<=7.5)
+                                printf("%s %f %d %d %d\n", barrio[i].fuente, barrio[i].pH, barrio[i].conductividad, barrio[i].turbidez, barrio[i].coliformes);}}
+
+                         else if(ph<=8){
+                            printf("Las fuentes con un ph m%cs cercanas a %f que se encuentran entre 7.5 y 8 son:\n", 160, ph);
+                        for(i=0;i<TAM_FUENTE;i++){
+							  if (barrio[i].pH >=7.5 && barrio[i].pH<=8)
+                                printf("%s %f %d %d %d\n", barrio[i].fuente, barrio[i].pH, barrio[i].conductividad, barrio[i].turbidez, barrio[i].coliformes);}}}
+
+
+void buscarcond(struct Tfuente barrio[],int conductividad, int TAM_FUENTE){
+	int i=0;
+
+                        if(conductividad>=100 && conductividad<=150){
+                            printf("Las conductividades m%cs cercanas de %d que se encuentran entre 100 y 150 son:\n",160, conductividad);
+                          for(i=0;i<TAM_FUENTE;i++){
+
+                              if (barrio[i].conductividad >=100 && barrio[i].conductividad<=150)
+                                printf("%s %f %d %d %d\n", barrio[i].fuente, barrio[i].pH, barrio[i].conductividad, barrio[i].turbidez, barrio[i].coliformes);}}
+
+                        else if(conductividad>150 && conductividad<=200){
+                            printf("Las conductividades m%cs cercanas de %d que se encuentran entre 150 y 200 son\n", 160, conductividad);
+                              for(i=0;i<TAM_FUENTE;i++){
+							  if (barrio[i].conductividad >=150 && barrio[i].conductividad<=200)
+                         printf("%s %f %d %d %d\n", barrio[i].fuente, barrio[i].pH, barrio[i].conductividad, barrio[i].turbidez, barrio[i].coliformes);}}
+
+                         else if(conductividad>200 && conductividad<=250){
+                            printf("Las conductividades m%cs cercanas de %d que se encuentran entre 200 y 250 son\n", 160, conductividad);
+                          for(i=0;i<TAM_FUENTE;i++){
+							  if (barrio[i].conductividad >=200 && barrio[i].conductividad<=250)
+                                printf("%s %f %d %d %d\n", barrio[i].fuente, barrio[i].pH, barrio[i].conductividad, barrio[i].turbidez, barrio[i].coliformes);}}
+
+                        else if(conductividad>250 && conductividad<=300){
+                            printf("Las conductividades m%cs cercanas de %d que se encuentran entre 250 y 300 son\n", 160, conductividad);
+                              for(i=0;i<TAM_FUENTE;i++){
+							  if (barrio[i].conductividad >=250 && barrio[i].conductividad<=300)
+                                printf("%s %f %d %d %d\n", barrio[i].fuente, barrio[i].pH, barrio[i].conductividad, barrio[i].turbidez, barrio[i].coliformes);}}
+
+
+}
+
+void buscarturb (struct Tfuente barrio[],int turbidez, int TAM_FUENTE){
+                        int i=0;
+
+                        if(turbidez == 0){
+                            printf("Las fuentes de turbidez %d son:\n", turbidez);
+                          for(i=0;i<TAM_FUENTE;i++){
+							  if (barrio[i].conductividad == 0)
+                                printf("%s %f %d %d %d\n", barrio[i].fuente, barrio[i].pH, barrio[i].conductividad, barrio[i].turbidez, barrio[i].coliformes);}}
+
+                        else if(turbidez == 1){
+                            printf("Las fuentes de turbidez %d son\n", turbidez);
+                            for(i=0;i<TAM_FUENTE;i++){
+							  if (barrio[i].conductividad == 1)
+                                printf("%s %f %d %d %d\n", barrio[i].fuente, barrio[i].pH, barrio[i].conductividad, barrio[i].turbidez, barrio[i].coliformes);}}
+
+                         else if(turbidez == 2){
+                            printf("Las fuentes de turbidez %d son\n", turbidez);
+                         for(i=0;i<TAM_FUENTE;i++){
+
+                              if (barrio[i].conductividad == 2)
+                                printf("%s %f %d %d %d\n", barrio[i].fuente, barrio[i].pH, barrio[i].conductividad, barrio[i].turbidez, barrio[i].coliformes);}}
+
+                        else if(turbidez == 3){
+                            printf("Las fuentes de turbidez %d son\n", turbidez);
+
+                             for(i=0;i<TAM_FUENTE;i++){
+							  if (barrio[i].conductividad == 3)
+                                printf("%s %f %d %d %d\n", barrio[i].fuente, barrio[i].pH, barrio[i].conductividad, barrio[i].turbidez, barrio[i].coliformes);}}
+
+                        else if(turbidez == 4){
+                            printf("Las fuentes de turbidez %d son\n", turbidez);
+
+                              if (barrio[i].conductividad == 4)
+                                printf("%s %f %d %d %d\n", barrio[i].fuente, barrio[i].pH, barrio[i].conductividad, barrio[i].turbidez, barrio[i].coliformes);}
+
+                            else if(turbidez == 5){
+                            printf("Las fuentes de turbidez %d son \n", turbidez);
+                           for(i=0;i<TAM_FUENTE;i++){
+                              if (barrio[i].conductividad == 5)
+                                printf("%s %f %d %d %d\n", barrio[i].fuente, barrio[i].pH, barrio[i].conductividad, barrio[i].turbidez, barrio[i].coliformes);}}
+
+                            else if(turbidez == 10){
+                            printf("Las fuentes de turbidez %d son\n", turbidez);
+                           for(i=0;i<TAM_FUENTE;i++){
+                              if (barrio[i].conductividad == 10)
+                                printf("%s %f %d %d %d\n", barrio[i].fuente, barrio[i].pH, barrio[i].conductividad, barrio[i].turbidez, barrio[i].coliformes);}}
+
+                            else {
+                                printf("No existen fuentes con esa conductividad\n");
+                            }
+                        }
+
+
+
+
+
+
+void buscarcoliforme(struct Tfuente barrio[], int coliformes, int TAM_FUENTE){
+                        int i=0;
+
+
+                        if(coliformes == 0){
+                            printf("Las fuentes con una cantidad de %d de colonias coliformes \n", coliformes);
+                          for(i=0;i<TAM_FUENTE;i++){
+                              if (barrio[i].coliformes == 0)
+                                printf("%s %f %d %d %d\n", barrio[i].fuente, barrio[i].pH, barrio[i].conductividad, barrio[i].turbidez, barrio[i].coliformes);}}
+                        else if(coliformes == 1){
+                            printf("Las fuentes con una cantidad de %d de colonias coliformes \n", coliformes);
+                            for(i=0;i<TAM_FUENTE;i++){
+                                    if (barrio[i].coliformes == 1)
+                                        printf("%s %f %d %d %d\n", barrio[i].fuente, barrio[i].pH, barrio[i].conductividad, barrio[i].turbidez, barrio[i].coliformes);}}
+                        else if(coliformes == 2){
+                            printf("Las fuentes con una cantidad de %d de colonias coliformes \n", coliformes);
+                           for(i=0;i<TAM_FUENTE;i++){
+                                    if (barrio[i].coliformes == 2)
+                                        printf("%s %f %d %d %d\n", barrio[i].fuente, barrio[i].pH, barrio[i].conductividad, barrio[i].turbidez, barrio[i].coliformes);}}
+                        else printf("No hay esa cantidad de colonias coliformes \n");
+}
+float mediac (struct Tfuente barrio[], int dim) {
+	int i=0;
+	float media=0;
+
+for(i=1;i<=dim;i++){
+		media += barrio[i].conductividad;}
+
+
+	return (media);
+}
+float mediaspH (struct Tfuente barrio[], int dim) {
+	int i=0;
+	float media=0;
+for(i=1;i<=dim;i++){
+		media += barrio[i].pH;}
+
+
+	return (media);
+}
+float mediasturbidez(struct Tfuente barrio[], int dim) {
+	int i=0;
+	float media=0;
+
+for(i=1;i<=dim;i++){
+		media += barrio[i].turbidez;}
+
+
+	return (media);
+}
+float mediascoliformes(struct Tfuente barrio[], int dim) {
+	int i=0;
+	float media=0;
+	for(i=1;i<=dim;i++){
+
+		media += barrio[i].coliformes;}
+
+
+	return media;}
