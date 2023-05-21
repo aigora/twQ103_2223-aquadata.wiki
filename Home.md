@@ -193,7 +193,7 @@ Por último, se imprimirán por pantalla las distintas medias de cada parámetro
 
 En próximo lugar, si se ha entrado como opción profesor, la opción permitirá al usuario ingresar una o varias fuentes al programa con sus datos correspondientes. Para ello, se ha contado con el número previo de fuentes más la añadida o añadidas y mediante un bucle for se pedirán los datos nuevos. 
 Más tarde, se abrirá el fichero que contiene los datos de las fuentes previas, en modo escritura.
-En último lugar, gracias a la función fprintf, los datos nuevos quedarán escritos en el fichero original, quedando entonces añadidos y se cerrará el fichero mediante fopen.
+En último lugar, gracias a la función fprintf, los datos nuevos quedarán escritos en el fichero original, quedando entonces añadidos y se cerrará el fichero mediante fclose.
 
 
 
@@ -234,7 +234,7 @@ En último lugar, gracias a la función fprintf, los datos nuevos quedarán escr
 
 			break;
 ```
-La tercera opción que el usuario podrá escoger es el apartado de información. Se ha creado una nueva variable llamada nespecies. La cual, dependiendo del tipo de coliformes que contenga una determinada fuente, se imprimirán por pantalla diferentes datos. 
+La tercera opción que el usuario, ya sea profesor o alumno, podrá escoger es el apartado de información. Se ha creado una nueva variable llamada nespecies. La cual, dependiendo del tipo de coliformes que contenga una determinada fuente, se imprimirán por pantalla diferentes datos. 
 Para ellos, mediante un bucle for, se ha recorrido el parámetro "Coliformes" de cada fuente del fichero. El usuario podrá conocer las causas y advertencias sobre las fuentes que tengan un o dos tipos de coliformes patógenos, además de los benefecios de las fuentes que no los tengan. Tras introducir el número de coliformes deseados entre 0 y 2, se imprimirán aquellas fuentes que porten el número de coliformes introducido. En el caso de que el usuario introduzca un valor superior a 2 u otro elemento, se le notificará que no hay esa cantidad de coliformes.
 
 
